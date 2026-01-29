@@ -1,0 +1,22 @@
+[
+  {"event_id":"e001","user_id":101,"event_type":"login","event_timestamp":"2026-01-28T10:01:12","device":"mobile","location":"Pune","amount":null},
+  {"event_id":"e002","user_id":102,"event_type":"purchase","event_timestamp":"2026-01-28T10:02:45","device":"web","location":"Mumbai","amount":299.99},
+  {"event_id":"e003","user_id":103,"event_type":"logout","event_timestamp":"2026-01-28T10:03:10","device":"mobile","location":"Delhi","amount":null},
+  {"event_id":"e004","user_id":104,"event_type":"login","event_timestamp":"2026-01-28T10:04:22","device":"web","location":"Bangalore","amount":null},
+  {"event_id":"e005","user_id":105,"event_type":"purchase","event_timestamp":"2026-01-28T10:05:55","device":"mobile","location":"Chennai","amount":499.50},
+  {"event_id":"e006","user_id":106,"event_type":"login","event_timestamp":"2026-01-28T10:06:33","device":"mobile","location":"Hyderabad","amount":null},
+  {"event_id":"e007","user_id":107,"event_type":"purchase","event_timestamp":"2026-01-28T10:07:40","device":"web","location":"Pune","amount":1200.00},
+  {"event_id":"e008","user_id":108,"event_type":"logout","event_timestamp":"2026-01-28T10:08:15","device":"mobile","location":"Mumbai","amount":null},
+  {"event_id":"e009","user_id":109,"event_type":"login","event_timestamp":"2026-01-28T10:09:01","device":"web","location":"Delhi","amount":null},
+  {"event_id":"e010","user_id":110,"event_type":"purchase","event_timestamp":"2026-01-28T10:10:22","device":"mobile","location":"Kolkata","amount":799.99},
+  {"event_id":"e011","user_id":111,"event_type":"login","event_timestamp":"2026-01-28T10:11:45","device":"web","location":"Pune","amount":null},
+  {"event_id":"e012","user_id":112,"event_type":"logout","event_timestamp":"2026-01-28T10:12:05","device":"mobile","location":"Bangalore","amount":null},
+  {"event_id":"e013","user_id":113,"event_type":"purchase","event_timestamp":"2026-01-28T10:13:50","device":"web","location":"Mumbai","amount":150.75},
+  {"event_id":"e014","user_id":114,"event_type":"login","event_timestamp":"2026-01-28T10:14:18","device":"mobile","location":"Delhi","amount":null},
+  {"event_id":"e015","user_id":115,"event_type":"purchase","event_timestamp":"2026-01-28T10:15:30","device":"mobile","location":"Pune","amount":999.00},
+  {"event_id":"e016","user_id":116,"event_type":"logout","event_timestamp":"2026-01-28T10:16:42","device":"web","location":"Chennai","amount":null},
+  {"event_id":"e017","user_id":117,"event_type":"login","event_timestamp":"2026-01-28T10:17:10","device":"mobile","location":"Hyderabad","amount":null},
+  {"event_id":"e018","user_id":118,"event_type":"purchase","event_timestamp":"2026-01-28T10:18:25","device":"web","location":"Bangalore","amount":2500.00},
+  {"event_id":"e019","user_id":119,"event_type":"logout","event_timestamp":"2026-01-28T10:19:05","device":"mobile","location":"Mumbai","amount":null},
+  {"event_id":"e020","user_id":120,"event_type":"login","event_timestamp":"2026-01-28T10:20:55","device":"web","location":"Pune","amount":null}
+]
